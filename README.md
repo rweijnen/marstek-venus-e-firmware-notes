@@ -259,7 +259,7 @@ This follows the standard AWS IoT endpoint pattern:
 
 Decompiled output from Hex-Rays and other tools is stored in the [`reverse/`](reverse/) folder.
 
-- [`reverse/hexrays/psuedo/ac_app_1488_0306.c`](reverse/hexrays/psuedo/ac_app_1488_0306.c) — Decompiled pseudo-C from main firmware binary.
+- [`reverse/hexrays/pseudo/ac_app_1488_0306.c`](reverse/hexrays/pseudo/ac_app_1488_0306.c) — Decompiled pseudo-C from main firmware binary.
 
 📜 License
 
